@@ -16,15 +16,15 @@
   <body class="bg-black">
     <header
       id="header"
-      class="fixed top-0 left-0 z-50 flex items-center justify-between w-full px-6 py-4 transition-all bg-transparent border-b border-gray-200 backdrop-blur-md"
+      class="fixed top-0 left-0 z-50 flex items-center justify-between w-full px-6 py-4 transition-all bg-white border-b border-gray-200"
     >
       <h3 class="font-serif text-3xl text-black title">ALVIOR</h3>
 
       <ul class="hidden gap-8 font-serif text-black menu md:flex">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#catalog">Catalog</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Catalog">Catalog</a></li>
+        <li><a href="#Contact">Contact</a></li>
       </ul>
 
       <button id="menu-bars" class="text-3xl text-black md:hidden">☰</button>
@@ -37,10 +37,10 @@
       <button id="close-sidebar" class="mb-6 text-2xl">✕</button>
 
       <ul class="flex flex-col gap-5 font-serif">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#catalog">Catalog</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Catalog">Catalog</a></li>
+        <li><a href="#Contact">Contact</a></li>
       </ul>
     </div>
 
@@ -51,7 +51,7 @@
       ↑
     </button>
     <img src="f11.jpg" class="w-full h-[300px] object-cover" />
-    <section class="w-full py-10 bg-black">
+    <section id="Home" class="w-full py-10 bg-black">
       <div
         class="container flex flex-col items-center gap-10 mx-auto md:flex-row"
       >
@@ -114,8 +114,7 @@
           </h1>
 
           <button
-            onclick="window.location.href"
-            ="http://127.0.0.1:5501/index1.html#Catalog"
+            onclick="window.location.href='http://127.0.0.1:5501/index1.html#Catalog'"
             data-aos="fade-right"
             data-aos-duration="1000"
             class="px-8 py-3 font-semibold text-black transition bg-white shadow-lg rounded-xl hover:bg-gray-100"

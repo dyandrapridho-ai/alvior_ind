@@ -5,15 +5,15 @@ let floatingBtn = document.getElementById("floating-button");
 
 function ubahWarnaHeader() {
   if (window.scrollY > 0) {
-    header.style.backgroundColor = "gray";
+    header.style.backgroundColor = "black";
     header.style.borderBottom = "1px solid black";
     title.style.color = "white";
     menuItems.forEach(i => i.style.color = "white");
   } else {
-    header.style.backgroundColor = "black"; 
+    header.style.backgroundColor = "white"; 
     header.style.borderBottom = "1px solid #e5e5e5";
-    title.style.color = "yellow";
-    menuItems.forEach(i => i.style.color = "yellow");
+    title.style.color = "black";
+    menuItems.forEach(i => i.style.color = "black");
   }
 }
 
