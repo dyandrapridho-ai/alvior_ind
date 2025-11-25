@@ -5,36 +5,58 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ALVIOR</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      #sidebar-responsive.active {
+        right: 0;
+        opacity: 1;
+      }
+    </style>
   </head>
   <body class="bg-black">
     <header
-      class="flex items-center justify-center p-4 bg-black rounded shadow "
+      id="header"
+      class="fixed top-0 left-0 z-50 flex items-center justify-between w-full px-6 py-4 transition-all bg-transparent border-b border-gray-200 backdrop-blur-md"
     >
-      <h3 class="font-serif text-3xl text-yellow-500">ALVIOR</h3>
-      <ul class="flex gap-4 text-white">
-        <li class="font-serif ml-30">
-          <a href="https://www.instagram.com/ddyndr_17/">Home</a>
-        </li>
-        <li class="font-serif ml-30">
-          <a href="#About">About</a>
-        </li>
-        <li class="font-serif ml-30">
-          <a href="http://127.0.0.1:5501/index1.html#Catalog">Catalog</a>
-        </li>
-        <li class="font-serif ml-30">
-          <a href="#Contact">Contact</a>
-        </li>
+      <h3 class="font-serif text-3xl text-black title">ALVIOR</h3>
+
+      <ul class="hidden gap-8 font-serif text-black menu md:flex">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#catalog">Catalog</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
+
+      <button id="menu-bars" class="text-3xl text-black md:hidden">☰</button>
     </header>
-    <img
-      src="f11.jpg"
-      class="w-full h-[300px] object-cover object-center"
-    />
+
+    <div
+      id="sidebar-responsive"
+      class="fixed top-0 right-0 z-50 flex-col hidden w-64 h-full p-6 text-white transition-all duration-300 bg-black opacity-0"
+    >
+      <button id="close-sidebar" class="mb-6 text-2xl">✕</button>
+
+      <ul class="flex flex-col gap-5 font-serif">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#catalog">Catalog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <button
+      id="floating-button"
+      class="fixed hidden p-4 text-xl text-white bg-black rounded-full shadow-lg bottom-6 right-6"
+    >
+      ↑
+    </button>
+    <img src="f11.jpg" class="w-full h-[300px] object-cover" />
     <section class="w-full py-10 bg-black">
-      <div class="container flex items-center gap-10 mx-auto ">
+      <div
+        class="container flex flex-col items-center gap-10 mx-auto md:flex-row"
+      >
         <div class="w-1/2">
-          <h1  class="mb-4 text-3xl font-semibold tracking-widest text-white">
+          <h1 class="mb-4 text-3xl font-semibold tracking-widest text-white">
             ELEGANT & CLASSY MUSLIM
           </h1>
           <p class="max-w-md leading-relaxed text-white">
@@ -43,10 +65,7 @@
             setiap aktifitas anda.
           </p>
         </div>
-        <video 
-          class="w-[830px] h-[290px] object-cover"
-          controls
-          >
+        <video class="w-[830px] h-[290px] object-cover" controls>
           <source src="jubah-lngth5.mp4" type="video/mp4" />
         </video>
       </div>
@@ -56,14 +75,20 @@
       id="About"
       class="flex items-center justify-center min-h-screen bg-black"
     >
-      <div class="max-w-md p-6 text-center bg-black rounded-lg shadow-md ">
+      <div class="max-w-md p-6 text-center bg-black rounded-lg shadow-md">
         <div class="w-full">
-          <h1 data-aos="fade-up"
-     data-aos-duration="1000" class="mb-4 text-5xl font-semibold tracking-widest text-white">
+          <h1
+            data-aos="fade-up"
+            data-aos-duration="1000"
+            class="mb-4 text-5xl font-semibold tracking-widest text-white"
+          >
             About
           </h1>
-          <p data-aos="fade-up"
-     data-aos-duration="1000" class="max-w-md leading-relaxed text-white ">
+          <p
+            data-aos="fade-left"
+            data-aos-duration="1000"
+            class="max-w-md leading-relaxed text-white"
+          >
             Alvior adalah brand fashion pria yang berfokus pada jubah elegan
             berkelas tinggi, dirancang khusus untuk pria modern yang menghargai
             keanggunan, kualitas, dan kenyamanan. Kami menghadirkan perpaduan
@@ -76,29 +101,39 @@
     </section>
 
     <section class="flex items-center justify-center min-h-screen bg-black">
-      <div class="flex gap-24 px-10 py-6 bg-black">
+      <div
+        class="flex flex-col items-center gap-24 px-10 py-6 bg-black md:flex-row"
+      >
         <div class="flex flex-col text-left">
-          <h1 data-aos="fade-right"
-     data-aos-duration="1000" class="mb-4 text-5xl font-bold tracking-widest text-white">
+          <h1
+            data-aos="fade-right"
+            data-aos-duration="1000"
+            class="mb-4 text-5xl font-bold tracking-widest text-white"
+          >
             KUNJUNGI BUTIK ALVIOR
           </h1>
 
           <button
-            onclick=window.location.href="http://127.0.0.1:5501/index1.html#Catalog"
+            onclick="window.location.href"
+            ="http://127.0.0.1:5501/index1.html#Catalog"
             data-aos="fade-right"
-     data-aos-duration="1000" class="px-8 py-3 font-semibold text-black transition bg-white shadow-lg rounded-xl hover:bg-gray-100"
+            data-aos-duration="1000"
+            class="px-8 py-3 font-semibold text-black transition bg-white shadow-lg rounded-xl hover:bg-gray-100"
           >
             Klik Catalog
           </button>
         </div>
 
-        <div data-aos="fade-left"
-     data-aos-duration="1000" class="max-w-md text-left ">
+        <div
+          data-aos="fade-left"
+          data-aos-duration="1000"
+          class="max-w-md text-left"
+        >
           <p class="mb-4 text-xl leading-relaxed text-white">
             #EleganceClassyMuslim
           </p>
 
-          <p class="leading-relaxed text-white ">
+          <p class="leading-relaxed text-white">
             Insyaa Allah Gamis ALVIOR dibuat dengan bahan yang lembut dan tebal
             yang akan memberikan kenyamanan saat dikenakan baik saat beribadah
             maupun aktifitas sehari-hari. Selain itu, Gamis ALVIOR didesain
@@ -109,21 +144,26 @@
       </div>
     </section>
 
-    <section 
-    id="Contact"
-     class="w-full py-16 bg-black">
-      <h2 data-aos="fade-down"
-     data-aos-duration="1000" class="mb-10 text-3xl font-bold text-center text-white">
-        Contact 
+    <section id="Contact" class="w-full py-16 bg-black">
+      <h2
+        data-aos="fade-down"
+        data-aos-duration="1000"
+        class="mb-10 text-3xl font-bold text-center text-white"
+      >
+        Contact
       </h2>
 
-      <div class="grid max-w-4xl grid-cols-1 gap-6 mx-auto md:grid-cols-2">
-
-        <div data-aos="fade-right"
-     data-aos-duration="1000" class="flex items-center gap-4 p-6 bg-white shadow-md rounded-xl">
+      <div
+        class="flex flex-col items-center max-w-4xl gap-6 mx-auto md:flex-row"
+      >
+        <div
+          data-aos="fade-right"
+          data-aos-duration="1000"
+          class="flex items-center gap-4 p-6 bg-white shadow-md rounded-xl"
+        >
           <div class="text-2xl text-blue-500">📧</div>
           <div>
-            <p class="font-semibold text-gray-700 ">Email: </p>
+            <p class="font-semibold text-gray-700">Email:</p>
             <a
               href="mailto:ridhodyandra@gmail.com"
               class="text-blue-500 hover:underline"
@@ -133,8 +173,11 @@
           </div>
         </div>
 
-        <div data-aos="fade-left"
-     data-aos-duration="1000" class="flex items-center gap-4 p-6 bg-white shadow-md rounded-xl">
+        <div
+          data-aos="fade-left"
+          data-aos-duration="1000"
+          class="flex items-center gap-4 p-6 bg-white shadow-md rounded-xl"
+        >
           <div class="text-2xl text-blue-500">📞</div>
           <div>
             <p class="font-semibold text-gray-700">Phone:</p>
@@ -146,7 +189,8 @@
       </div>
     </section>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
+
+    <script src="header.js" defer></script>
     <script>
       AOS.init();
     </script>
