@@ -8,12 +8,12 @@ function ubahWarnaHeader() {
     header.style.backgroundColor = "black";
     header.style.borderBottom = "1px solid black";
     title.style.color = "white";
-    menuItems.forEach(i => i.style.color = "white");
+    menuItems.forEach((i) => (i.style.color = "white"));
   } else {
-    header.style.backgroundColor = "white"; 
+    header.style.backgroundColor = "white";
     header.style.borderBottom = "1px solid #e5e5e5";
     title.style.color = "black";
-    menuItems.forEach(i => i.style.color = "black");
+    menuItems.forEach((i) => (i.style.color = "black"));
   }
 }
 
@@ -25,8 +25,8 @@ floatingBtn.onclick = () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 };
 
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-  link.addEventListener("click", e => {
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener("click", (e) => {
     let target = document.querySelector(link.getAttribute("href"));
     if (!target) return;
     e.preventDefault();
@@ -46,7 +46,7 @@ menuBars.addEventListener("click", () => {
 
 closeSidebar.addEventListener("click", () => {
   sidebar.classList.remove("active");
-  setTimeout(() => sidebar.style.display = "none", 300);
+  setTimeout(() => (sidebar.style.display = "none"), 300);
   menuBars.style.display = "block";
 });
 
