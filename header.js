@@ -10,10 +10,10 @@ function ubahWarnaHeader() {
     title.style.color = "white";
     menuItems.forEach(i => i.style.color = "white");
   } else {
-    header.style.backgroundColor = "white"; 
+    header.style.backgroundColor = "black"; 
     header.style.borderBottom = "1px solid #e5e5e5";
-    title.style.color = "black";
-    menuItems.forEach(i => i.style.color = "black");
+    title.style.color = "white";
+    menuItems.forEach(i => i.style.color = "white");
   }
 }
 
